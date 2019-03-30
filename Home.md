@@ -1,1 +1,2 @@
-Welcome to the File-and-Database-Management-Project-1 wiki!
+The project was created by Anastasia Borissova, Christina Mu Du, and Mahin Doshi.
+
