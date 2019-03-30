@@ -2,8 +2,7 @@ Our testing strategy involved utilizing python’s exception handlers (try and e
 
 Another testing strategy that was used was to create sample test cases in the instance of question 5, where we had to take ties into account. For instance, if there were 6 areas, but there was a 2 way tie amongst them then all 6 areas had to be outputted. Other test cases that we went through:
 
-**main(): **
-
+**main():**
 * Input all function numbers (1 - 6) and check that they go to the specific function without fail by printing any statements in the question function.
 * Input other numbers (not 1-6) and see if program still doesn’t crash but says that input is not a valid choice and prompts the user to try again
 
