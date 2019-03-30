@@ -29,6 +29,7 @@ Another testing strategy that was used was to create sample test cases in the in
 * Try empty input 
 
 **question4():** 
+
 Choosing individual or summary:
   * test incorrect input (not 1 or 2) (ex. “5” or “e”)
     * try inputting 1
@@ -39,11 +40,11 @@ Check individual option:
   * input correct author’s email (ex. 'Harry@Email')
   * try invalid input (ex. ‘Harry’)
 
-**question5(): **
+**question5():**
 * changed the database to test for the event that there were less than 5 most popular areas
 * changed the database to test for the event that there were more than 5 areas that were equally as popular (in the event of the tie) 
 
-**question6(): **
+**question6():**
 * Manipulated the database to double check the results of the graph
 * Manipulated the number of reviewers
 * Manipulated the scores given by reviewers
